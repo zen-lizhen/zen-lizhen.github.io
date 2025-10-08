@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zhen Li, PhD | Product Leader</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* slate-50 */
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .highlight-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .highlight-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="text-slate-700">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 glassmorphism">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-slate-800">Zhen Li, PhD</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="hover:text-cyan-600 transition duration-300">About</a>
+                <a href="#highlights" class="hover:text-cyan-600 transition duration-300">Highlights</a>
+                <a href="#education" class="hover:text-cyan-600 transition duration-300">Education</a>
+                <a href="#activities" class="hover:text-cyan-600 transition duration-300">Activities</a>
+            </nav>
+            <a href="https://www.linkedin.com/in/janelizhen/" target="_blank" class="hidden md:inline-block bg-cyan-600 text-white px-4 py-2 rounded-md hover:bg-cyan-700 transition duration-300">
+                Connect on LinkedIn
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12 md:py-20">
+
+        <!-- Hero Section -->
+        <section id="hero" class="text-center min-h-[60vh] flex flex-col justify-center items-center">
+            <div class="max-w-4xl">
+                 <img src="Zhen_Li.jpg" alt="Zhen Li" class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-white shadow-lg object-cover">
+                <h1 class="text-4xl md:text-6xl font-bold text-slate-800 leading-tight mb-4">Zhen Li, PhD</h1>
+                <p class="text-xl md:text-2xl text-cyan-700 font-medium mb-8">Product Leader | MBA | Computer Science PhD</p>
+                <p class="text-lg text-slate-600 max-w-3xl mx-auto">
+                    Driving product innovation with cutting-edge technologies like Blockchain and Generative AI to deliver impactful enterprise solutions.
+                </p>
+                 <div class="mt-10 flex justify-center gap-4">
+                    <a href="#about" class="bg-slate-800 text-white px-6 py-3 rounded-md hover:bg-slate-900 transition duration-300 text-lg">Learn More</a>
+                    <a href="https://www.linkedin.com/in/janelizhen/" target="_blank" class="bg-white text-slate-800 px-6 py-3 rounded-md hover:bg-slate-100 transition duration-300 border border-slate-300 text-lg">
+                        View LinkedIn
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 md:py-32 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-800 mb-12">About Me</h2>
+            <div class="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-xl shadow-lg">
+                <p class="text-lg md:text-xl leading-relaxed text-slate-600">
+                    Seasoned Product Leader with a decade of experience driving product vision, strategy, and end-to-end execution. My expertise lies in AI-first product development, with deep experience in Generative AI, machine learning, and cloud services, leading strategic initiatives that deliver significant business impact and user growth.
+                </p>
+                <p class="text-lg md:text-xl leading-relaxed text-slate-600">
+                    Cross-functional leader, driving alignment and delivering results with teams across engineering, applied science, design, and GTM. My approach is both user-centric and data-driven, grounded in deep user research and a relentless focus on moving key business metrics, building consensus to lead complex projects from ambiguity to launch.
+                </p>
+                <p class="text-lg md:text-xl leading-relaxed text-slate-600">
+                    Outside of my core roles, I am passionate about mentoring and contributing to the tech ecosystem as a career coach, working with founders and early-stage investors.
+                </p>
+            </div>
+        </section>
+
+        <!-- Experience Highlights Section -->
+        <section id="highlights" class="py-20 md:py-32 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-800 mb-16">Career Highlights</h2>
+            <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
+                
+                <!-- Highlight 1: GenAI for Amazon Sellers -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden highlight-card">
+                    <img src="https://i.ytimg.com/vi/t5luFLlUhpc/maxresdefault.jpg" alt="Amazon Accelerate" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <p class="text-sm font-semibold text-cyan-600">Amazon</p>
+                        <h3 class="text-xl font-bold text-slate-800 mt-1">Generative AI for Amazon Sellers</h3>
+                        <p class="text-slate-600 mt-2">Spearheaded the integration of Generative AI into Amazon's Opportunity Explorer tool, transforming how sellers identify market opportunities. This innovation boosted user session time by 20% and achieved over 50% organic adoption.</p>
+                        <a href="https://www.youtube.com/watch?v=t5luFLlUhpc" target="_blank" class="mt-4 inline-block text-cyan-600 font-semibold hover:underline">Watch the Innovation Showcase →</a>
+                    </div>
+                </div>
+
+                <!-- Highlight 2: AWS & Carrier Cold Chain -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden highlight-card">
+                    <img src="https://i.ytimg.com/vi/Ej0DQAG88q4/maxresdefault.jpg" alt="Carrier Lynx" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <p class="text-sm font-semibold text-cyan-600">Amazon Web Services</p>
+                        <h3 class="text-xl font-bold text-slate-800 mt-1">Transforming the Global Cold Chain</h3>
+                        <p class="text-slate-600 mt-2">Led the co-development initiative with Carrier to launch Lynx, a digital platform to reduce food and medication spoilage. Managed executive relationships to unify fragmented shipping processes and increase end-to-end visibility.</p>
+                         <a href="https://www.youtube.com/watch?v=Ej0DQAG88q4" target="_blank" class="mt-4 inline-block text-cyan-600 font-semibold hover:underline">See the AWS & Carrier Collaboration →</a>
+                    </div>
+                </div>
+
+                <!-- Highlight 3: Azure Blockchain -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden highlight-card">
+                     <img src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2018/05/Azure-Blockchain-Workbench-R3-architecture-diagram.png" alt="Azure Blockchain" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <p class="text-sm font-semibold text-cyan-600">Microsoft</p>
+                        <h3 class="text-xl font-bold text-slate-800 mt-1">Democratizing Blockchain Development</h3>
+                        <p class="text-slate-600 mt-2">Co-founded Azure Blockchain services and delivered the Azure Blockchain Workbench. This toolkit accelerated use-case ideation and dramatically reduced time-to-production for enterprise blockchain applications from years to months.</p>
+                        <a href="https://azure.microsoft.com/en-us/blog/simplifying-blockchain-app-development-with-azure-blockchain-workbench-2/" target="_blank" class="mt-4 inline-block text-cyan-600 font-semibold hover:underline">Read the Azure Blog Post →</a>
+                    </div>
+                </div>
+
+                <!-- Highlight 4: Product Management Coaching -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden highlight-card">
+                     <img src="https://images.squarespace-cdn.com/content/v1/60a2d201e74b350438a0c441/f5a02422-944a-4712-afe5-249cb375e114/Leland-Logo-Horizontal-Black.png" alt="Leland Coaching" class="w-full h-48 object-contain p-4">
+                    <div class="p-6">
+                        <p class="text-sm font-semibold text-cyan-600">Coaching & Mentorship</p>
+                        <h3 class="text-xl font-bold text-slate-800 mt-1">Guiding the Next Generation of PMs</h3>
+                        <p class="text-slate-600 mt-2">As a coach on Leland, I help aspiring and early-career Product Managers from diverse backgrounds break into the field and excel in their roles, sharing insights from my experience at top tech companies like Amazon and Microsoft.</p>
+                        <a href="https://www.joinleland.com/content/item/urn:contentEntry:689a77f1d89d117feaff87db" target="_blank" class="mt-4 inline-block text-cyan-600 font-semibold hover:underline">View My Coaching Profile →</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-20 md:py-32 bg-slate-100 rounded-xl fade-in">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-800 mb-16">Education</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-lg font-bold text-cyan-700">MBA</h3>
+                        <p class="font-semibold text-slate-800">University of Washington</p>
+                        <p class="text-sm text-slate-500">Foster School of Business</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-lg font-bold text-cyan-700">PhD, Computer Science</h3>
+                        <p class="font-semibold text-slate-800">University of Georgia</p>
+                         <p class="text-sm text-slate-500">P.E.O. International Peace Scholarship</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-lg font-bold text-cyan-700">BS & BE</h3>
+                        <p class="font-semibold text-slate-800">Fudan University & University College Dublin</p>
+                        <p class="text-sm text-slate-500">First Honor Graduate</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Professional Activities Section -->
+        <section id="activities" class="py-20 md:py-32 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-800 mb-16">Professional Activities</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="space-y-6">
+                    <div class="bg-white p-5 rounded-lg shadow-sm flex items-center space-x-4">
+                        <div class="flex-shrink-0 h-10 w-10 bg-cyan-100 text-cyan-700 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283-.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-slate-800">Public Speaking</h5>
+                            <p class="text-slate-600">Amazon Accelerate, Microsoft Tech Summit, University of Hong Kong</p>
+                        </div>
+                    </div>
+                     <div class="bg-white p-5 rounded-lg shadow-sm flex items-center space-x-4">
+                        <div class="flex-shrink-0 h-10 w-10 bg-cyan-100 text-cyan-700 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-slate-800">Academia & Teaching</h5>
+                            <p class="text-slate-600">Adjunct Professor at The Kyoto College of Graduate Studies for Informatics & Southern New Hampshire University</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-5 rounded-lg shadow-sm flex items-center space-x-4">
+                         <div class="flex-shrink-0 h-10 w-10 bg-cyan-100 text-cyan-700 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-slate-800">Community Engagement</h5>
+                            <p class="text-slate-600">Judge for UW's MBA Case Competition & Reviewer for Grace Hopper Conference</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-slate-300">
+        <div class="container mx-auto px-6 py-10 text-center">
+            <h3 class="text-2xl font-bold text-white mb-4">Let's Connect</h3>
+            <p class="mb-6">Feel free to reach out via LinkedIn.</p>
+            <a href="https://www.linkedin.com/in/janelizhen/" target="_blank" class="bg-cyan-600 text-white px-6 py-3 rounded-md hover:bg-cyan-700 transition duration-300 inline-block">
+                Connect on LinkedIn
+            </a>
+            <div class="mt-8 border-t border-slate-700 pt-6">
+                <p>&copy; 2025 Zhen Li. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            document.querySelectorAll('.fade-in').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
+
