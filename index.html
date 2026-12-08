@@ -45,6 +45,9 @@
             transform: translateY(-5px);
             box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
         }
+        /* Photo rows: each photo's width follows its aspect ratio, so a row shares one height and keeps order */
+        .photo-row figure { flex: var(--a) 1 calc(var(--a) * 11rem); }
+        @media (max-width: 639px) { .photo-row figure { flex: 1 1 100%; } }
     </style>
 </head>
 <body class="text-slate-700">
@@ -57,7 +60,6 @@
                 <a href="#about" class="hover:text-cyan-600 transition duration-300">About</a>
                 <a href="#current" class="hover:text-cyan-600 transition duration-300">Current Work</a>
                 <a href="#highlights" class="hover:text-cyan-600 transition duration-300">Highlights</a>
-                <a href="#public-interest" class="hover:text-cyan-600 transition duration-300">Public Interest</a>
                 <a href="#photography" class="hover:text-cyan-600 transition duration-300">Photography</a>
                 <a href="#education" class="hover:text-cyan-600 transition duration-300">Education</a>
                 <a href="#activities" class="hover:text-cyan-600 transition duration-300">Activities</a>
@@ -108,15 +110,33 @@
         <!-- Current Work Section -->
         <section id="current" class="py-20 md:py-32 fade-in">
             <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-800 mb-16">Current Work</h2>
-            <div class="max-w-5xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden highlight-card md:flex">
-                <a href="https://mifo-start.vercel.app" target="_blank" class="block md:w-1/2 bg-stone-100">
-                    <img src="img/mifo.jpg" alt="The mifo home page: Your family's wealth, kept where your AI agent can work from it, beside a fictional demo family's net worth and todos" width="1000" height="472" loading="lazy" class="w-full h-full object-cover object-left">
-                </a>
-                <div class="p-6 md:p-8 md:w-1/2 flex flex-col justify-center">
-                    <p class="text-sm font-semibold text-cyan-600">Founder and builder, independent</p>
-                    <h3 class="text-xl font-bold text-slate-800 mt-1">mifo: micro family office software</h3>
-                    <p class="text-slate-600 mt-2">&ldquo;Your family's wealth, kept where your AI agent can work from it.&rdquo; mifo is a private ledger and memory for one family: AI agents read it, update it and remember from it, through MCP. It never connects to bank accounts, and each family gets its own deployment and database. I designed and built it solo.</p>
-                    <a href="https://mifo-start.vercel.app" target="_blank" class="mt-4 inline-block text-cyan-600 font-semibold hover:underline">Visit mifo →</a>
+            <div class="max-w-5xl mx-auto space-y-8">
+                <!-- Havelland Missing Links -->
+    <div class="bg-white rounded-xl shadow-lg overflow-hidden highlight-card md:flex">
+                    <a href="https://zen-lizhen.github.io/havelland-missing-links/" target="_blank" class="block md:w-1/2 bg-[#0d0a12]">
+                        <img src="img/havelland.jpg" alt="Glowing lines run from a data center in Wustermark, west of Berlin, into fog labelled Around Berlin, Germany and Europe" width="1000" height="618" loading="lazy" class="w-full h-full object-cover">
+                    </a>
+                    <div class="p-6 md:p-8 md:w-1/2 flex flex-col justify-center">
+                        <p class="text-sm font-semibold text-cyan-600">Early prototype, 2026</p>
+                        <h3 class="text-xl font-bold text-slate-800 mt-1">Havelland Missing Links</h3>
+                        <p class="text-slate-600 mt-2">A first version of a community-built map of data centers west of Berlin. It traces who their computing serves and who pays the local costs, and it shows where the public record runs out.</p>
+                        <div class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                            <a href="https://zen-lizhen.github.io/havelland-missing-links/" target="_blank" class="text-cyan-600 font-semibold hover:underline">Open the prototype →</a>
+                            <a href="https://github.com/zen-lizhen/havelland-missing-links" target="_blank" class="text-cyan-600 font-semibold hover:underline">View the source →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- mifo -->
+    <div class="bg-white rounded-xl shadow-lg overflow-hidden highlight-card md:flex">
+                    <a href="https://mifo-start.vercel.app" target="_blank" class="block md:w-1/2 bg-stone-100">
+                        <img src="img/mifo.jpg" alt="The mifo home page: Your family's wealth, kept where your AI agent can work from it, beside a fictional demo family's net worth and todos" width="1000" height="472" loading="lazy" class="w-full h-full object-cover object-left">
+                    </a>
+                    <div class="p-6 md:p-8 md:w-1/2 flex flex-col justify-center">
+                        <p class="text-sm font-semibold text-cyan-600">Founder and builder, independent</p>
+                        <h3 class="text-xl font-bold text-slate-800 mt-1">mifo: micro family office software</h3>
+                        <p class="text-slate-600 mt-2">&ldquo;Your family's wealth, kept where your AI agent can work from it.&rdquo; mifo is a private ledger and memory for one family: AI agents read it, update it and remember from it, through MCP. It never connects to bank accounts, and each family gets its own deployment and database. I designed and built it solo.</p>
+                        <a href="https://mifo-start.vercel.app" target="_blank" class="mt-4 inline-block text-cyan-600 font-semibold hover:underline">Visit mifo →</a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -176,75 +196,151 @@
             </div>
         </section>
 
-        <!-- Public-Interest Work Section -->
-        <section id="public-interest" class="py-20 md:py-32 fade-in">
-            <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-800 mb-16">Public-Interest Work</h2>
-            <div class="max-w-5xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden highlight-card md:flex">
-                <a href="https://zen-lizhen.github.io/havelland-missing-links/" target="_blank" class="block md:w-1/2 bg-[#0d0a12]">
-                    <img src="img/havelland.jpg" alt="Glowing lines run from a data center in Wustermark, west of Berlin, into fog labelled Around Berlin, Germany and Europe" width="1000" height="618" loading="lazy" class="w-full h-full object-cover">
-                </a>
-                <div class="p-6 md:p-8 md:w-1/2 flex flex-col justify-center">
-                    <p class="text-sm font-semibold text-cyan-600">Early prototype, 2026</p>
-                    <h3 class="text-xl font-bold text-slate-800 mt-1">Havelland Missing Links</h3>
-                    <p class="text-slate-600 mt-2">A first version of a community-built map of data centers west of Berlin. It traces who their computing serves and who pays the local costs, and it shows where the public record runs out.</p>
-                    <div class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
-                        <a href="https://zen-lizhen.github.io/havelland-missing-links/" target="_blank" class="text-cyan-600 font-semibold hover:underline">Open the prototype →</a>
-                        <a href="https://github.com/zen-lizhen/havelland-missing-links" target="_blank" class="text-cyan-600 font-semibold hover:underline">View the source →</a>
-                    </div>
+        <!-- Photography Section: three series -->
+        <section id="photography" class="py-20 md:py-32 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-800 mb-16">Photography</h2>
+            <div class="max-w-6xl mx-auto">
+                <div class="max-w-3xl mx-auto text-center mb-10">
+                    <h3 class="text-xl font-semibold text-cyan-700">Infrared (2011)</h3>
+                    <p class="text-slate-600 mt-3 leading-relaxed">One campus, photographed over a single day in infrared. Foliage turns white, skies darken and streak — the most familiar place I knew became somewhere I had never been. The series is an early exercise in observability: change the sensor, and the same world shows a different truth. That question — what our instruments let us see, and what they hide — runs through all of my work, in photography and in the data systems I build.</p>
+                </div>
+                <div class="photo-row flex flex-wrap gap-4">
+                    <figure style="--a: 1.501">
+                        <a href="img/photography/full/01-main-building.jpg" target="_blank"><img src="img/photography/01-main-building.jpg" alt="Infrared photograph: a campus main building seen through trees whose leaves have turned white" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Main building through white trees</figcaption>
+                    </figure>
+                    <figure style="--a: 1.501">
+                        <a href="img/photography/full/02-streaked-sky.jpg" target="_blank"><img src="img/photography/02-streaked-sky.jpg" alt="Infrared photograph: a dark sky streaked with cloud above white trees" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Streaked sky</figcaption>
+                    </figure>
+                    <figure style="--a: 1.501">
+                        <a href="img/photography/full/03-library.jpg" target="_blank"><img src="img/photography/03-library.jpg" alt="Infrared photograph: a library building under a canopy of white trees" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">The library under a white canopy</figcaption>
+                    </figure>
+                    <figure style="--a: 1.501">
+                        <a href="img/photography/full/04-bollards.jpg" target="_blank"><img src="img/photography/04-bollards.jpg" alt="Infrared photograph: dark bollards along a path lined with white shrubs" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Bollards and shrubs</figcaption>
+                    </figure>
+                    <figure style="--a: 1.501">
+                        <a href="img/photography/full/05-cirrus-burst.jpg" target="_blank"><img src="img/photography/05-cirrus-burst.jpg" alt="Infrared photograph: cirrus clouds bursting across the sky above white treetops" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Cirrus burst</figcaption>
+                    </figure>
+                    <figure style="--a: 1.501">
+                        <a href="img/photography/full/06-fountain.jpg" target="_blank"><img src="img/photography/06-fountain.jpg" alt="Infrared photograph: a fountain in front of white trees and a streaked sky" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">The fountain</figcaption>
+                    </figure>
+                    <figure style="--a: 1.501">
+                        <a href="img/photography/full/07-intersection-at-dusk.jpg" target="_blank"><img src="img/photography/07-intersection-at-dusk.jpg" alt="Infrared photograph: traffic lights and light trails at an intersection under a red sky" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Intersection at dusk</figcaption>
+                    </figure>
+                    <div aria-hidden="true" style="flex: 1000 1 0%"></div>
                 </div>
             </div>
-        </section>
-
-        <!-- Photography Section -->
-        <section id="photography" class="py-20 md:py-32 fade-in">
-            <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-800 mb-6">Photography</h2>
-            <div class="max-w-3xl mx-auto text-center mb-12">
-                <h3 class="text-xl font-semibold text-cyan-700">Infrared (2011)</h3>
-                <p class="text-slate-600 mt-3 leading-relaxed">One campus, photographed over a single day in infrared. Foliage turns white, skies darken and streak — the most familiar place I knew became somewhere I had never been. The series is an early exercise in observability: change the sensor, and the same world shows a different truth. That question — what our instruments let us see, and what they hide — runs through all of my work, in photography and in the data systems I build.</p>
+            <div class="max-w-6xl mx-auto mt-24">
+                <div class="max-w-3xl mx-auto text-center mb-10">
+                    <h3 class="text-xl font-semibold text-cyan-700">Kyoto, Before the Crowds</h3>
+                    <p class="text-slate-600 mt-3 leading-relaxed">Kyoto's most visited places in the first hour of the day, before the crowds arrive. The same streets and temples the tour buses reach by nine, photographed while they still belong to the people who live and work there, and to almost no one else.</p>
+                </div>
+                <div class="photo-row flex flex-wrap gap-4">
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/kyoto/full/01-suirokaku-aqueduct-nanzenji.jpg" target="_blank"><img src="img/photography/kyoto/01-suirokaku-aqueduct-nanzenji.jpg" alt="Photograph: The Suirokaku aqueduct at Nanzen-ji" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">The Suirokaku aqueduct at Nanzen-ji</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/kyoto/full/02-yasaka-pagoda-from-ninenzaka.jpg" target="_blank"><img src="img/photography/kyoto/02-yasaka-pagoda-from-ninenzaka.jpg" alt="Photograph: Yasaka Pagoda from Ninenzaka" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Yasaka Pagoda from Ninenzaka</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/kyoto/full/03-ninenzaka-empty.jpg" target="_blank"><img src="img/photography/kyoto/03-ninenzaka-empty.jpg" alt="Photograph: Ninenzaka, empty" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Ninenzaka, empty</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/kyoto/full/04-yasaka-pagoda-crape-myrtle.jpg" target="_blank"><img src="img/photography/kyoto/04-yasaka-pagoda-crape-myrtle.jpg" alt="Photograph: Yasaka Pagoda with crape myrtle" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Yasaka Pagoda with crape myrtle</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/kyoto/full/05-sannenzaka-steps.jpg" target="_blank"><img src="img/photography/kyoto/05-sannenzaka-steps.jpg" alt="Photograph: Sannenzaka steps" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Sannenzaka steps</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/kyoto/full/06-garden-gate.jpg" target="_blank"><img src="img/photography/kyoto/06-garden-gate.jpg" alt="Photograph: A temple garden gate" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">A temple garden gate</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/kyoto/full/07-maples-through-glass.jpg" target="_blank"><img src="img/photography/kyoto/07-maples-through-glass.jpg" alt="Photograph: Maples through glass" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Maples through glass</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/kyoto/full/08-lotus.jpg" target="_blank"><img src="img/photography/kyoto/08-lotus.jpg" alt="Photograph: Lotus" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Lotus</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/kyoto/full/09-kiyomizu-pagoda-at-dusk.jpg" target="_blank"><img src="img/photography/kyoto/09-kiyomizu-pagoda-at-dusk.jpg" alt="Photograph: Kiyomizu pagoda at dusk" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Kiyomizu pagoda at dusk</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/kyoto/full/10-kiyomizu-dera-morning.jpg" target="_blank"><img src="img/photography/kyoto/10-kiyomizu-dera-morning.jpg" alt="Photograph: Kiyomizu-dera in the morning" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Kiyomizu-dera in the morning</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/kyoto/full/11-pontocho-kamo-river-night.jpg" target="_blank"><img src="img/photography/kyoto/11-pontocho-kamo-river-night.jpg" alt="Photograph: Pontocho and the Kamo River at night" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Pontocho and the Kamo River at night</figcaption>
+                    </figure>
+                    <div aria-hidden="true" style="flex: 1000 1 0%"></div>
+                </div>
             </div>
-            <div class="max-w-6xl mx-auto flex flex-wrap justify-center -m-2">
-                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
-                    <a href="img/photography/full/01-main-building.jpg" target="_blank">
-                        <img src="img/photography/01-main-building.jpg" alt="Infrared photograph: a campus main building seen through trees whose leaves have turned white" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
-                    </a>
-                    <figcaption class="text-sm text-slate-500 mt-2">Main building through white trees</figcaption>
-                </figure>
-                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
-                    <a href="img/photography/full/02-streaked-sky.jpg" target="_blank">
-                        <img src="img/photography/02-streaked-sky.jpg" alt="Infrared photograph: a dark sky streaked with cloud above white trees" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
-                    </a>
-                    <figcaption class="text-sm text-slate-500 mt-2">Streaked sky</figcaption>
-                </figure>
-                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
-                    <a href="img/photography/full/03-library.jpg" target="_blank">
-                        <img src="img/photography/03-library.jpg" alt="Infrared photograph: a library building under a canopy of white trees" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
-                    </a>
-                    <figcaption class="text-sm text-slate-500 mt-2">The library under a white canopy</figcaption>
-                </figure>
-                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
-                    <a href="img/photography/full/04-bollards.jpg" target="_blank">
-                        <img src="img/photography/04-bollards.jpg" alt="Infrared photograph: dark bollards along a path lined with white shrubs" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
-                    </a>
-                    <figcaption class="text-sm text-slate-500 mt-2">Bollards and shrubs</figcaption>
-                </figure>
-                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
-                    <a href="img/photography/full/05-cirrus-burst.jpg" target="_blank">
-                        <img src="img/photography/05-cirrus-burst.jpg" alt="Infrared photograph: cirrus clouds bursting across the sky above white treetops" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
-                    </a>
-                    <figcaption class="text-sm text-slate-500 mt-2">Cirrus burst</figcaption>
-                </figure>
-                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
-                    <a href="img/photography/full/06-fountain.jpg" target="_blank">
-                        <img src="img/photography/06-fountain.jpg" alt="Infrared photograph: a fountain in front of white trees and a streaked sky" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
-                    </a>
-                    <figcaption class="text-sm text-slate-500 mt-2">The fountain</figcaption>
-                </figure>
-                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
-                    <a href="img/photography/full/07-intersection-at-dusk.jpg" target="_blank">
-                        <img src="img/photography/07-intersection-at-dusk.jpg" alt="Infrared photograph: traffic lights and light trails at an intersection under a red sky" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
-                    </a>
-                    <figcaption class="text-sm text-slate-500 mt-2">Intersection at dusk</figcaption>
-                </figure>
+            <div class="max-w-6xl mx-auto mt-24">
+                <div class="max-w-3xl mx-auto text-center mb-10">
+                    <h3 class="text-xl font-semibold text-cyan-700">Ghosts (2019–2026)</h3>
+                    <p class="text-slate-600 mt-3 leading-relaxed">Places photographed after the people have left, or in the moment before anyone arrives. Benches nobody is sitting on, a memorial at dusk, a motel on an emptied highway, light still burning in windows and lanterns. What a place keeps of the people who pass through it.</p>
+                </div>
+                <div class="photo-row flex flex-wrap gap-4">
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/ghosts/full/01-berlin-memorial-at-dusk.jpg" target="_blank"><img src="img/photography/ghosts/01-berlin-memorial-at-dusk.jpg" alt="Photograph: Memorial to the Murdered Jews of Europe, Berlin, at dusk, 2022" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Memorial to the Murdered Jews of Europe, Berlin, at dusk, 2022</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/ghosts/full/02-bench-in-fog-cougar-mountain.jpg" target="_blank"><img src="img/photography/ghosts/02-bench-in-fog-cougar-mountain.jpg" alt="Photograph: Bench in fog, Cougar Mountain, 2023" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Bench in fog, Cougar Mountain, 2023</figcaption>
+                    </figure>
+                    <figure style="--a: 1.778">
+                        <a href="img/photography/ghosts/full/03-bench-at-dusk-cougar-mountain.jpg" target="_blank"><img src="img/photography/ghosts/03-bench-at-dusk-cougar-mountain.jpg" alt="Photograph: Bench at dusk, Cougar Mountain, 2026" width="800" height="450" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Bench at dusk, Cougar Mountain, 2026</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/ghosts/full/04-roys-motel-route-66.jpg" target="_blank"><img src="img/photography/ghosts/04-roys-motel-route-66.jpg" alt="Photograph: Roy's Motel, Route 66, 2023" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Roy's Motel, Route 66, 2023</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/ghosts/full/05-culvert-tunnel-bellevue.jpg" target="_blank"><img src="img/photography/ghosts/05-culvert-tunnel-bellevue.jpg" alt="Photograph: Culvert tunnel, Bellevue, 2019" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Culvert tunnel, Bellevue, 2019</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/ghosts/full/06-rail-tracks-berlin.jpg" target="_blank"><img src="img/photography/ghosts/06-rail-tracks-berlin.jpg" alt="Photograph: Rail tracks past a brick works, Berlin, 2022" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Rail tracks past a brick works, Berlin, 2022</figcaption>
+                    </figure>
+                    <figure style="--a: 0.750">
+                        <a href="img/photography/ghosts/full/07-spiral-stairwell-berlin.jpg" target="_blank"><img src="img/photography/ghosts/07-spiral-stairwell-berlin.jpg" alt="Photograph: Spiral stairwell, Berlin, 2022" width="600" height="800" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Spiral stairwell, Berlin, 2022</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/ghosts/full/08-dawn-skyline-steam.jpg" target="_blank"><img src="img/photography/ghosts/08-dawn-skyline-steam.jpg" alt="Photograph: Dawn skyline with steam plumes, 2024" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Dawn skyline with steam plumes, 2024</figcaption>
+                    </figure>
+                    <figure style="--a: 1.778">
+                        <a href="img/photography/ghosts/full/09-drowned-forest-pond-cougar-mountain.jpg" target="_blank"><img src="img/photography/ghosts/09-drowned-forest-pond-cougar-mountain.jpg" alt="Photograph: Drowned forest pond, Cougar Mountain, 2026" width="800" height="450" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Drowned forest pond, Cougar Mountain, 2026</figcaption>
+                    </figure>
+                    <figure style="--a: 0.750">
+                        <a href="img/photography/ghosts/full/10-lantern-bellevue.jpg" target="_blank"><img src="img/photography/ghosts/10-lantern-bellevue.jpg" alt="Photograph: Lantern, Bellevue, 2024" width="600" height="800" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">Lantern, Bellevue, 2024</figcaption>
+                    </figure>
+                    <figure style="--a: 1.333">
+                        <a href="img/photography/ghosts/full/11-led-flag-times-square.jpg" target="_blank"><img src="img/photography/ghosts/11-led-flag-times-square.jpg" alt="Photograph: LED flag, Times Square, 2024" width="800" height="600" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300"></a>
+                        <figcaption class="text-sm text-slate-500 mt-2">LED flag, Times Square, 2024</figcaption>
+                    </figure>
+                    <div aria-hidden="true" style="flex: 1000 1 0%"></div>
+                </div>
             </div>
         </section>
 
