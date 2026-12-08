@@ -57,7 +57,7 @@
                 <a href="#about" class="hover:text-cyan-600 transition duration-300">About</a>
                 <a href="#highlights" class="hover:text-cyan-600 transition duration-300">Highlights</a>
                 <a href="#public-interest" class="hover:text-cyan-600 transition duration-300">Public Interest</a>
-                <a href="#photography" class="hover:text-cyan-600 transition duration-300" hidden>Photography</a>
+                <a href="#photography" class="hover:text-cyan-600 transition duration-300">Photography</a>
                 <a href="#education" class="hover:text-cyan-600 transition duration-300">Education</a>
                 <a href="#activities" class="hover:text-cyan-600 transition duration-300">Activities</a>
             </nav>
@@ -152,7 +152,7 @@
                         <p class="text-sm font-semibold text-cyan-600">Microsoft</p>
                         <h3 class="text-xl font-bold text-slate-800 mt-1">Co-Inventor: Access Control on Blockchain</h3>
                         <p class="text-slate-600 mt-2">Co-invented a way for members of a blockchain consortium to share data and enforce role-based access control on-chain. Published as US patent application 2021/0092127.</p>
-                        <a href="https://patents.google.com/patent/US20210092127A1/en" target="_blank" class="mt-4 inline-block text-cyan-600 font-semibold hover:underline">View on Google Patents →</a>
+                        <a href="files/US20210092127A1.pdf" target="_blank" class="mt-4 inline-block text-cyan-600 font-semibold hover:underline">Read the patent application (PDF) →</a>
                     </div>
                 </div>
 
@@ -178,18 +178,56 @@
             </div>
         </section>
 
-        <!-- Photography Section: hidden until photos are added.
-             To show it: put photos in img/photography/, copy the <figure> example below once per photo,
-             then delete the word "hidden" here and on the Photography link in the nav at the top. -->
-        <section id="photography" class="py-20 md:py-32 fade-in" hidden>
-            <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-800 mb-16">Photography</h2>
-            <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-4">
-                <!--
-                <figure>
-                    <img src="img/photography/01.jpg" alt="Describe the photo" loading="lazy" class="w-full aspect-square object-cover rounded-lg shadow">
-                    <figcaption class="text-sm text-slate-500 mt-2">Place, year</figcaption>
+        <!-- Photography Section -->
+        <section id="photography" class="py-20 md:py-32 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-800 mb-6">Photography</h2>
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <h3 class="text-xl font-semibold text-cyan-700">Infrared (2011)</h3>
+                <p class="text-slate-600 mt-3 leading-relaxed">One campus, photographed over a single day in infrared. Foliage turns white, skies darken and streak — the most familiar place I knew became somewhere I had never been. The series is an early exercise in observability: change the sensor, and the same world shows a different truth. That question — what our instruments let us see, and what they hide — runs through all of my work, in photography and in the data systems I build.</p>
+            </div>
+            <div class="max-w-6xl mx-auto flex flex-wrap justify-center -m-2">
+                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
+                    <a href="img/photography/full/01-main-building.jpg" target="_blank">
+                        <img src="img/photography/01-main-building.jpg" alt="Infrared photograph: a campus main building seen through trees whose leaves have turned white" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
+                    </a>
+                    <figcaption class="text-sm text-slate-500 mt-2">Main building through white trees</figcaption>
                 </figure>
-                -->
+                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
+                    <a href="img/photography/full/02-streaked-sky.jpg" target="_blank">
+                        <img src="img/photography/02-streaked-sky.jpg" alt="Infrared photograph: a dark sky streaked with cloud above white trees" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
+                    </a>
+                    <figcaption class="text-sm text-slate-500 mt-2">Streaked sky</figcaption>
+                </figure>
+                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
+                    <a href="img/photography/full/03-library.jpg" target="_blank">
+                        <img src="img/photography/03-library.jpg" alt="Infrared photograph: a library building under a canopy of white trees" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
+                    </a>
+                    <figcaption class="text-sm text-slate-500 mt-2">The library under a white canopy</figcaption>
+                </figure>
+                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
+                    <a href="img/photography/full/04-bollards.jpg" target="_blank">
+                        <img src="img/photography/04-bollards.jpg" alt="Infrared photograph: dark bollards along a path lined with white shrubs" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
+                    </a>
+                    <figcaption class="text-sm text-slate-500 mt-2">Bollards and shrubs</figcaption>
+                </figure>
+                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
+                    <a href="img/photography/full/05-cirrus-burst.jpg" target="_blank">
+                        <img src="img/photography/05-cirrus-burst.jpg" alt="Infrared photograph: cirrus clouds bursting across the sky above white treetops" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
+                    </a>
+                    <figcaption class="text-sm text-slate-500 mt-2">Cirrus burst</figcaption>
+                </figure>
+                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
+                    <a href="img/photography/full/06-fountain.jpg" target="_blank">
+                        <img src="img/photography/06-fountain.jpg" alt="Infrared photograph: a fountain in front of white trees and a streaked sky" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
+                    </a>
+                    <figcaption class="text-sm text-slate-500 mt-2">The fountain</figcaption>
+                </figure>
+                <figure class="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 p-2">
+                    <a href="img/photography/full/07-intersection-at-dusk.jpg" target="_blank">
+                        <img src="img/photography/07-intersection-at-dusk.jpg" alt="Infrared photograph: traffic lights and light trails at an intersection under a red sky" width="800" height="533" loading="lazy" class="w-full h-auto rounded-lg shadow hover:opacity-90 transition duration-300">
+                    </a>
+                    <figcaption class="text-sm text-slate-500 mt-2">Intersection at dusk</figcaption>
+                </figure>
             </div>
         </section>
 
