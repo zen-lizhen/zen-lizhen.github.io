@@ -18,7 +18,7 @@
     <script>
         // Links to a series on this page (e.g. /#coastal) now open the series' own page
         (function () {
-            var series = ['coastal', 'infrared', 'kyoto', 'ghosts'];
+            var series = ['coastal', 'infrared', 'smoky', 'kyoto', 'ghosts'];
             function go() {
                 var id = location.hash.slice(1);
                 if (series.indexOf(id) !== -1) location.replace('photography/' + id + '/');
@@ -233,7 +233,16 @@
                         <div class="p-5 flex flex-col flex-1">
                             <h3 class="text-lg font-semibold text-cyan-700">Infrared (2011)</h3>
                             <p class="text-sm text-slate-500 mt-1">7 photographs</p>
-                            <p class="text-sm text-slate-600 mt-3 leading-relaxed line-clamp-3">One campus, photographed over a single day in infrared. Foliage turns white, skies darken and streak — the most familiar place I knew became somewhere I had never been. The series is an early exercise in observability: change the sensor, and the same world shows a different truth. That question — what our instruments let us see, and what they hide — runs through all of my work, in photography and in the data systems I build.</p>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed line-clamp-3">One campus, photographed over a month in infrared. Foliage turns white, skies darken and streak — the most familiar place I knew became somewhere I had never been. The series is an early exercise in observability: change the sensor, and the same world shows a different truth. That question — what our instruments let us see, and what they hide — runs through all of my work, in photography and in the data systems I build.</p>
+                            <p class="text-sm font-medium text-cyan-700 mt-auto pt-4">View series <span aria-hidden="true">&rarr;</span></p>
+                        </div>
+                    </a>
+                    <a href="photography/smoky/" class="series-card group snap-start flex flex-col bg-white rounded-xl shadow hover:shadow-lg overflow-hidden transition duration-300">
+                        <div class="aspect-[4/3] overflow-hidden"><img src="img/photography/smoky/10-ridges-sea-of-clouds.jpg" alt="" width="800" height="533" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div>
+                        <div class="p-5 flex flex-col flex-1">
+                            <h3 class="text-lg font-semibold text-cyan-700">Smoky, Before the West</h3>
+                            <p class="text-sm text-slate-500 mt-1">10 photographs</p>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed line-clamp-3">The Great Smoky Mountains over three days in October 2012: a landscape suspended in fog, ridges layered blue over a sea of clouds, a forest emptied of everyone. The Smokies are where it started.</p>
                             <p class="text-sm font-medium text-cyan-700 mt-auto pt-4">View series <span aria-hidden="true">&rarr;</span></p>
                         </div>
                     </a>
